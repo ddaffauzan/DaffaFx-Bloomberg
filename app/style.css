@@ -1,1 +1,37 @@
 *{box-sizing:border-box}body{margin:0;background:#080a0d;color:#ddd;font:12px monospace}header{height:50px;background:#121820;border-bottom:1px solid #444;display:flex;align-items:center;gap:16px;padding:10px}header span,h1,h2{color:#ff9d20}header small{color:#888}time{margin-left:auto}button,select{background:#151d25;color:#ddd;border:1px solid #39434e;padding:8px;cursor:pointer}main{display:grid;grid-template-columns:190px 1fr}nav{min-height:calc(100vh - 50px);border-right:1px solid #333;padding:8px}nav button{display:block;width:100%;text-align:left;margin-bottom:3px}.active{color:#ff9d20;border-left:3px solid #ff9d20}nav p,small{color:#888}section{padding:12px;min-width:0}h1{font-size:17px}h2{font-size:13px;margin-top:16px}.status{background:#111b23;padding:8px;color:#8a9}.status span{float:right}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:8px}article{background:#10161d;border:1px solid #303943;padding:10px;margin-bottom:4px}article strong{display:block;color:#44d69a;font-size:22px;margin:8px 0}small{display:block;font-size:10px}a{color:#f4b451}.scroll{overflow:auto;max-height:65vh}table{width:100%;border-collapse:collapse;margin-top:5px}th,td{text-align:left;border-bottom:1px solid #28323c;padding:6px}th{color:#f5a623}tr:hover{background:#19232e}@media(max-width:700px){main{grid-template-columns:1fr}nav{min-height:auto;display:flex;overflow:auto}nav button{min-width:140px}nav p,header small{display:none}.grid{grid-template-columns:repeat(2,1fr)}time{font-size:9px}}:fullscreen{background:#080a0d;overflow:auto}
+/* Terminal workspace */
+:root{--bg:#08090b;--panel:#101318;--line:#30343a;--amber:#ff9d20;--muted:#92969d}
+body{font:13px "Consolas","Courier New",monospace;background:var(--bg)}
+header{height:48px;background:#101216;border-color:#36393e;position:sticky;top:0;z-index:2}
+header b{font-size:16px;letter-spacing:.3px}header button{font-size:11px}
+.ticker{display:flex;align-items:center;gap:0;border-bottom:1px solid var(--line);background:#0d1013;overflow:auto;white-space:nowrap}
+.ticker>span,.ticker>div,.ticker>small{padding:8px 14px;border-right:1px solid var(--line);font-size:11px}
+.ticker>span{color:var(--amber)}.ticker b{color:#777;margin-left:5px}
+main{grid-template-columns:190px minmax(0,1fr)}
+nav{background:#0b0d10;min-height:calc(100vh - 82px);position:sticky;top:82px;height:calc(100vh - 82px)}
+nav button{font:12px Consolas,monospace;background:transparent;border:0;border-bottom:1px solid #24272c;padding:12px 9px}
+nav button:hover{background:#1b1c1d;color:var(--amber)}
+nav button.active{background:#252019;border-left:3px solid var(--amber)}
+section{padding:14px;max-width:100%;overflow:hidden}
+h1{font-size:20px;letter-spacing:.4px;margin:8px 0;color:var(--amber)}
+h2{font-size:13px;color:var(--amber);margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+.status{border:1px solid #26332e;background:#101a17;margin:10px 0;color:#a2b4a9}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+article{background:var(--panel);border-color:var(--line);margin:0}
+.grid article{min-height:120px}
+article strong{font-size:24px;color:#ddd}
+article strong small{margin-top:8px;font-weight:normal}
+.workspace{display:grid;grid-template-columns:minmax(0,2fr) minmax(270px,1fr);gap:6px;margin-top:8px}
+.workspace>.scroll{border:1px solid var(--line);background:var(--panel);max-height:72vh;padding:8px}
+.workspace aside{display:grid;gap:6px;align-content:start;max-height:72vh;overflow:auto}
+.workspace aside article{padding:12px}
+.workspace table{font-size:12px;margin:0}
+th{background:#17191c;position:sticky;top:0;padding:10px 7px}
+td{padding:9px 7px}
+.headline{border-bottom:1px solid #292c30;padding:9px 0;line-height:1.4}
+.headline a{color:#d7d9db;text-decoration:none}
+.headline a:hover{color:var(--amber)}
+.headline small{margin-top:4px}
+select{font:12px Consolas,monospace}
+@media(max-width:900px){.workspace{grid-template-columns:1fr}.workspace aside{max-height:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){nav{position:static;height:auto;min-height:auto}main{grid-template-columns:1fr}header{gap:8px}header b{font-size:12px}section{padding:8px}.ticker>span,.ticker>div{padding:6px 9px}}
