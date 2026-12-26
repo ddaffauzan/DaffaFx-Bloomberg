@@ -1,0 +1,1 @@
+import './style.css'; export const metadata={title:'DaffaFX Bloomberg',description:'Global economic intelligence'}; export default function Layout({children}){return <html lang="id"><body>{children}</body></html>}
